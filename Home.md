@@ -33,7 +33,8 @@ Any changes made to the website will be tracked using GitHub even if the changes
 ### Changes made without using code
 1. If you do not have a GitHub account, please sign up for one and log in. 
 2. Go to [sv-pet-project repository](https://github.com/audrey35/sv-pet-project) 
-3. Click on Star and/or bookmark this page. Your starred repositories can be accessed by clicking on your gravatar icon on the top right corner.
+3. Click on Star and/or bookmark this page. Your starred repositories can be accessed by clicking on your gravatar icon on the top right corner.  
+[Youtube Video: Steps 4-6](https://www.youtube.com/watch?v=J3STGo6ZwYA)
 4. Click on the Issues tab.
 5. Find the issue that you would like to fix.
 6. Please use comments for the relevant issue to communicate with the person who requested a change. Please explain how you fixed the issue. You can attach files and add hyperlinks if needed, just like an email. Using GitHub's issue feature rather than email, makes it easier for us to keep track of what changes were made and when. Please remember to close the issue once the issue has been fixed.
