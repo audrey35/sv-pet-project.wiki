@@ -17,7 +17,7 @@ This wiki will guide you on how to:
   b. [Changes made without using code](#changes-made-without-using-code)
 
 ## Request changes to the SVPP website
-1. Go to [sv-pet-project repository](https://github.com/audrey35/sv-pet-project)
+1. Go to [sv-pet-project repository](https://github.com/audrey35/sv-pet-project)  
 [Youtube Video: Steps 2-5](https://www.youtube.com/watch?v=J3STGo6ZwYA)
 2. Click on the Issues tab.
 3. Click on the green New Issue button.
@@ -32,7 +32,7 @@ Any changes made to the website will be tracked using GitHub even if the changes
 2. You should be in Code tab. Click on Upload files to upload files and please remember to write a commit message when uploading the files. The commit message should include the keyword "fixes" and the issue number that this set of files are fixing. The format is "fixes #1" and this commit message will automatically close the issue and mark it as resolved. 
 
 ### Changes made without using code
-1. Go to [sv-pet-project repository](https://github.com/audrey35/sv-pet-project) 
+1. Go to [sv-pet-project repository](https://github.com/audrey35/sv-pet-project)  
 [Youtube Video: Steps 2-4 (comments explained at 6 min)](https://www.youtube.com/watch?v=J3STGo6ZwYA)
 2. Click on the Issues tab.
 3. Find the issue that you would like to fix.
