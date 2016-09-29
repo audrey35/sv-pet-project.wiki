@@ -2,7 +2,8 @@
 
 Welcome to Silicon Valley Pet Project Website Team's GitHub repository! This repository is used to track the requests for changing the website and the changes made to the website.
 
-When writing a commit message, please follow the guidelines below:
+How to write a commit message:
+
 1. Start with name of web page followed by a colon
 2. write a short summary of changes made (50 characters or less)
 3. If needed, write a detailed description after one blank line
